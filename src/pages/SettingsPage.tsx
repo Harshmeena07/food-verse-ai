@@ -383,7 +383,7 @@ export const SettingsPage: React.FC = () => {
               <div className="flex items-center justify-between">
                 <span className="text-stone-600">API Key Status:</span>
                 <span className={`font-semibold ${healthStatus?.hasApiKey ? 'text-emerald-700' : 'text-amber-700'}`}>
-                  {healthStatus?.hasApiKey ? '✓ Active & Attached via Secrets' : '⚠️ Missing in Environment'}
+                  {healthStatus?.hasApiKey ? '✓ Key loaded by server' : '⚠️ Missing: add GEMINI_API_KEY to .env, then restart the server'}
                 </span>
               </div>
             </div>

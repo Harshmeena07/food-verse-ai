@@ -4,9 +4,9 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-    return {
-  base: '/food-verse-ai/',
-
+  return {
+    // GitHub Pages serves project sites from /<repo>/; local servers use /.
+    base: process.env.GITHUB_PAGES === 'true' ? '/food-verse-ai/' : '/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
